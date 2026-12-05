@@ -37,7 +37,7 @@
     "TypeScript": 774835,
     "C": 439360,
     "C++": 355855,
-    "Go": 289546,
+    "Go": 296716,
     "Cython": 209844,
     "CSS": 41951,
     "Fortran": 40333,
@@ -55,11 +55,11 @@
     "Batchfile": 143
   },
   "year": 2026,
-  "commits_year": 111,
-  "commits_all": 197,
-  "contributions_year": 129,
-  "contributions_all": 238,
-  "streak_current": 4,
+  "commits_year": 114,
+  "commits_all": 200,
+  "contributions_year": 132,
+  "contributions_all": 241,
+  "streak_current": 5,
   "streak_longest": 6,
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
