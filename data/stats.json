@@ -39,7 +39,7 @@
     "TypeScript": 774835,
     "C": 439360,
     "C++": 355855,
-    "Go": 311045,
+    "Go": 318948,
     "Cython": 209844,
     "CSS": 41951,
     "Fortran": 40333,
@@ -63,5 +63,5 @@
   "contributions_all": 252,
   "streak_current": 8,
   "streak_longest": 8,
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
