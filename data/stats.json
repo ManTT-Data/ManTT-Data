@@ -30,24 +30,25 @@
     "bookmark-management": 0,
     "ManTT-Data": 0,
     "Leetcode-Solutions": 0,
-    "aavail-capstone": 0
+    "aavail-capstone": 0,
+    "temaz-roblox-portfolio": 0
   },
   "languages": {
     "Python": 62165468,
-    "HTML": 888542,
+    "HTML": 907237,
     "Jupyter Notebook": 840708,
     "TypeScript": 774835,
     "C": 439360,
     "C++": 355855,
     "Go": 318948,
     "Cython": 209844,
-    "CSS": 41951,
+    "CSS": 80629,
+    "JavaScript": 63057,
     "Fortran": 40333,
-    "JavaScript": 31930,
     "XSLT": 13139,
+    "PowerShell": 9892,
     "Move": 9412,
     "Shell": 9178,
-    "PowerShell": 9033,
     "Roff": 7889,
     "Dockerfile": 6914,
     "Meson": 4589,
@@ -57,11 +58,11 @@
     "Batchfile": 143
   },
   "year": 2026,
-  "commits_year": 124,
-  "commits_all": 213,
-  "contributions_year": 143,
-  "contributions_all": 255,
-  "streak_current": 0,
+  "commits_year": 127,
+  "commits_all": 216,
+  "contributions_year": 147,
+  "contributions_all": 259,
+  "streak_current": 1,
   "streak_longest": 8,
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
