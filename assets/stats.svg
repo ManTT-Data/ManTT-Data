@@ -39,8 +39,8 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <g class="ln" style="animation-delay:0.33s">
 <rect x="250.0" y="118.0" width="182.0" height="92.0" fill="#00d9ff" fill-opacity=".035" stroke="#00d9ff" stroke-opacity=".35"/>
 <path d="M250.0 130.0V118.0H262.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
-<text x="266.0" y="140.0" letter-spacing="1.5" class="dim" style="font-size:10.5px">CONTRIBUTIONS 2026</text>
-<text x="266.0" y="168.0" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">150</text><text x="266.0" y="168.0" font-weight="700" fill="#00d9ff" style="font-size:30px">150</text>
+<text x="266.0" y="140.0" letter-spacing="1.5" class="dim" style="font-size:10.5px">CONTRIBUTIONS 2027</text>
+<text x="266.0" y="168.0" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">0</text><text x="266.0" y="168.0" font-weight="700" fill="#00d9ff" style="font-size:30px">0</text>
 <text x="266.0" y="198.0" fill="#6e7681" style="font-size:12px">262 all time</text>
 </g>
 <g class="ln" style="animation-delay:0.41s">
@@ -62,7 +62,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <path d="M52 238V226H64" fill="none" stroke="#00d9ff" stroke-width="2"/>
 <text x="68" y="252" xml:space="preserve"><tspan class="cy">followers</tspan><tspan class="dim">.......</tspan> <tspan class="fg">1</tspan></text>
 <text x="68" y="274" xml:space="preserve"><tspan class="cy">forks</tspan><tspan class="dim">...........</tspan> <tspan class="fg">1</tspan></text>
-<text x="68" y="296" xml:space="preserve"><tspan class="cy">member since</tspan><tspan class="dim">....</tspan> <tspan class="fg">May 2024 (2y)</tspan></text>
+<text x="68" y="296" xml:space="preserve"><tspan class="cy">member since</tspan><tspan class="dim">....</tspan> <tspan class="fg">May 2024 (3y)</tspan></text>
 <text x="68" y="318" xml:space="preserve"><tspan class="cy">deck status</tspan><tspan class="dim">.....</tspan> <tspan class="fg">ONLINE ★</tspan></text>
 </g>
 <g class="ln" style="animation-delay:.7s">
